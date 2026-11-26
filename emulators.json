@@ -1,29 +1,127 @@
 {
-  "_ghi_chu": "Danh sách Kho giả lập. Chỉ ghi nguồn CHÍNH THỨC của tác giả. esde = tên emulator trong esde.json (để tự biết hệ máy + package). repo = GitHub có file .apk trong Releases (tải & cài thẳng). play = mã app trên Google Play. page = trang tải chính thức. labels = tên hệ máy hiện thêm khi không có trong esde.json.",
-  "version": 1,
-  "emulators": [
-    { "id": "retroarch", "name": "RetroArch", "esde": "RETROARCH", "play": "com.retroarch.aarch64", "page": "https://www.retroarch.com/?page=platforms", "note": "Một app chạy hàng chục hệ máy qua core libretro" },
-    { "id": "duckstation", "name": "DuckStation", "esde": "DUCKSTATION", "play": "com.github.stenzek.duckstation", "page": "https://www.duckstation.org/", "note": "Giả lập PS1 chính xác, nâng độ phân giải tốt" },
-    { "id": "epsxe", "name": "ePSXe", "esde": "EPSXE", "play": "com.epsxe.ePSXe", "paid": true, "note": "Giả lập PS1 lâu đời, nhẹ" },
-    { "id": "ppsspp", "name": "PPSSPP", "esde": "PPSSPP", "play": "org.ppsspp.ppsspp", "page": "https://www.ppsspp.org/download/", "note": "Giả lập PSP, chạy hầu hết game" },
-    { "id": "armsx2", "name": "ARMSX2", "esde": "ARMSX2", "repo": "ARMSX2/ARMSX2", "page": "https://github.com/ARMSX2/ARMSX2", "note": "Giả lập PS2 mã nguồn mở, dựa trên PCSX2" },
-    { "id": "play", "name": "Play!", "esde": "PLAY!", "play": "com.virtualapplications.play", "page": "https://purei.org/", "note": "Giả lập PS2 mã nguồn mở" },
-    { "id": "dolphin", "name": "Dolphin", "esde": "DOLPHIN", "play": "org.dolphinemu.dolphinemu", "page": "https://dolphin-emu.org/download/", "note": "Giả lập GameCube và Wii" },
-    { "id": "azahar", "name": "Azahar", "esde": "AZAHAR", "repo": "azahar-emu/azahar", "page": "https://azahar-emu.org/", "note": "Giả lập 3DS (kế thừa Citra/Lime3DS)" },
-    { "id": "melonds", "name": "melonDS", "esde": "MELONDS", "repo": "rafaelvcaetano/melonDS-android", "play": "me.magnum.melonds", "note": "Giả lập NDS mã nguồn mở" },
-    { "id": "drastic", "name": "DraStic", "esde": "DRASTIC", "play": "com.dsemu.drastic", "paid": true, "note": "Giả lập NDS rất mượt" },
-    { "id": "m64fz", "name": "Mupen64Plus FZ", "esde": "M64PLUS-FZ", "play": "org.mupen64plusae.v3.fzurita", "note": "Giả lập N64" },
-    { "id": "flycast", "name": "Flycast", "esde": "FLYCAST", "play": "com.flycast.emulator", "page": "https://github.com/flyinghead/flycast/releases", "note": "Dreamcast, Naomi, Atomiswave" },
-    { "id": "redream", "name": "Redream", "esde": "REDREAM", "play": "io.recompiled.redream", "note": "Giả lập Dreamcast nhẹ" },
-    { "id": "yaba", "name": "YabaSanshiro 2", "esde": "YABASANSHIRO-2", "play": "org.devmiyax.yabasanshioro2", "note": "Giả lập Sega Saturn" },
-    { "id": "eden", "name": "Eden", "esde": "EDEN", "repo": "eden-emulator/Releases", "page": "https://eden-emu.dev/", "packages": ["dev.eden.eden_emulator"], "note": "Giả lập Switch. Cần firmware và key từ máy Switch của bạn" },
-    { "id": "vita3k", "name": "Vita3K", "repo": "Vita3K/Vita3K-Android", "page": "https://vita3k.org/", "packages": ["org.vita3k.emulator"], "labels": ["PS Vita"], "note": "Giả lập PS Vita (thử nghiệm)" },
-    { "id": "aps3e", "name": "aPS3e", "esde": "APS3E", "play": "aenu.aps3e", "note": "Giả lập PS3 (thử nghiệm, cần máy mạnh)" },
-    { "id": "winlator", "name": "Winlator", "esde": "WINLATOR-GLIBC", "repo": "brunodev85/winlator", "packages": ["com.winlator"], "note": "Chạy game Windows trên Android" },
-    { "id": "pizzaboygba", "name": "Pizza Boy GBA", "esde": "PIZZA-BOY-GBA", "play": "it.dbtecno.pizzaboygba", "note": "Giả lập GBA chính xác" },
-    { "id": "pizzaboygbc", "name": "Pizza Boy GBC", "esde": "PIZZA-BOY-GBC", "play": "it.dbtecno.pizzaboy", "note": "Giả lập Game Boy / Color" },
-    { "id": "snes9x", "name": "Snes9x EX+", "esde": "SNES9X-EXPLUS", "play": "com.explusalpha.Snes9xPlus", "note": "Giả lập SNES" },
-    { "id": "mdemu", "name": "MD.emu", "esde": "MD-EMU", "play": "com.explusalpha.MdEmu", "paid": true, "note": "Mega Drive, Master System, Mega CD" },
-    { "id": "mame4droid", "name": "MAME4droid 2024", "esde": "MAME4DROID-CURRENT", "play": "com.seleuco.mame4d2024", "note": "Máy arcade (MAME)" }
-  ]
+ "_ghi_chu": "Danh sách Kho giả lập. Chỉ nguồn CHÍNH THỨC của tác giả, không dùng Google Play (khách không cần tài khoản Google). esde = tên emulator trong esde.json (để tự biết hệ máy + package). repo = GitHub có file .apk trong Releases (tải & cài thẳng, tự biết bản mới). direct = trang tải chính thức có link .apk: index (trang để đọc), match (regex, nhóm 1 = phiên bản), url (mẫu link, {v} = phiên bản), pick = first (bản đầu tiên trên trang) | max (số lớn nhất). asset = regex lọc tên file .apk trong GitHub Releases. page = trang tải chính thức. labels = tên hệ máy hiện thêm khi không có trong esde.json.",
+ "version": 2,
+ "emulators": [
+  {
+   "id": "retroarch",
+   "name": "RetroArch",
+   "esde": "RETROARCH",
+   "direct": {
+    "index": "https://buildbot.libretro.com/stable/",
+    "match": "/stable/(\\d+\\.\\d+\\.\\d+)/",
+    "url": "https://buildbot.libretro.com/stable/{v}/android/RetroArch_aarch64.apk",
+    "pick": "max"
+   },
+   "page": "https://www.retroarch.com/?page=platforms",
+   "note": "Một app chạy hàng chục hệ máy (NES, SNES, GBA, PS1, N64, Mega Drive...) qua core libretro"
+  },
+  {
+   "id": "ppsspp",
+   "name": "PPSSPP",
+   "esde": "PPSSPP",
+   "direct": {
+    "index": "https://www.ppsspp.org/download/",
+    "match": "files/(\\d+(?:_\\d+)+)/ppsspp\\.apk",
+    "url": "https://www.ppsspp.org/files/{v}/ppsspp.apk",
+    "pick": "first"
+   },
+   "page": "https://www.ppsspp.org/download/",
+   "note": "Giả lập PSP, chạy hầu hết game"
+  },
+  {
+   "id": "armsx2",
+   "name": "ARMSX2",
+   "esde": "ARMSX2",
+   "repo": "ARMSX2/ARMSX2",
+   "page": "https://github.com/ARMSX2/ARMSX2",
+   "note": "Giả lập PS2 mã nguồn mở, dựa trên PCSX2"
+  },
+  {
+   "id": "dolphin",
+   "name": "Dolphin",
+   "esde": "DOLPHIN",
+   "direct": {
+    "index": "https://dolphin-emu.org/download/",
+    "match": "releases/(\\d{4}[a-z]?)/dolphin-\\d{4}[a-z]?\\.apk",
+    "url": "https://dl.dolphin-emu.org/releases/{v}/dolphin-{v}.apk",
+    "pick": "first"
+   },
+   "page": "https://dolphin-emu.org/download/",
+   "note": "Giả lập GameCube và Wii"
+  },
+  {
+   "id": "azahar",
+   "name": "Azahar",
+   "esde": "AZAHAR",
+   "repo": "azahar-emu/azahar",
+   "page": "https://azahar-emu.org/",
+   "note": "Giả lập 3DS (kế thừa Citra/Lime3DS)"
+  },
+  {
+   "id": "melonds",
+   "name": "melonDS",
+   "esde": "MELONDS",
+   "repo": "rafaelvcaetano/melonDS-android",
+   "page": "https://github.com/rafaelvcaetano/melonDS-android",
+   "note": "Giả lập NDS mã nguồn mở"
+  },
+  {
+   "id": "flycast",
+   "name": "Flycast",
+   "esde": "FLYCAST",
+   "repo": "flyinghead/flycast",
+   "page": "https://github.com/flyinghead/flycast/releases",
+   "note": "Dreamcast, Naomi, Atomiswave"
+  },
+  {
+   "id": "eden",
+   "name": "Eden",
+   "esde": "EDEN",
+   "repo": "eden-emulator/Releases",
+   "page": "https://eden-emu.dev/",
+   "packages": [
+    "dev.eden.eden_emulator"
+   ],
+   "note": "Giả lập Switch. Cần firmware và key từ máy Switch của bạn"
+  },
+  {
+   "id": "vita3k",
+   "name": "Vita3K",
+   "repo": "Vita3K/Vita3K-Android",
+   "page": "https://vita3k.org/",
+   "packages": [
+    "org.vita3k.emulator"
+   ],
+   "labels": [
+    "PS Vita"
+   ],
+   "note": "Giả lập PS Vita (thử nghiệm)"
+  },
+  {
+   "id": "aps3e",
+   "name": "aPS3e",
+   "esde": "APS3E",
+   "repo": "aenu1/aps3e",
+   "page": "https://github.com/aenu1/aps3e",
+   "note": "Giả lập PS3 (thử nghiệm, cần máy mạnh)"
+  },
+  {
+   "id": "winlator",
+   "name": "Winlator",
+   "esde": "WINLATOR-GLIBC",
+   "repo": "brunodev85/winlator",
+   "packages": [
+    "com.winlator"
+   ],
+   "note": "Chạy game Windows trên Android"
+  },
+  {
+   "id": "mame4droid",
+   "name": "MAME4droid",
+   "esde": "MAME4DROID-CURRENT",
+   "repo": "seleuco/MAME4droid-Current",
+   "page": "https://github.com/seleuco/MAME4droid-Current",
+   "note": "Máy arcade (MAME)"
+  }
+ ]
 }
