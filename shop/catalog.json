@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "name": "Kho WEIRDSTORE",
+  "updated": "2026-11-28",
+  "notice": "BẢN THỬ: kho đang chuẩn bị. Món bên dưới chỉ để thử tải & cài.",
+  "items": [
+    {
+      "id": "flycast-test",
+      "type": "app",
+      "name": "Flycast (thử kho)",
+      "version": "2.7",
+      "version_code": 0,
+      "package": "com.flycast.emulator",
+      "min_sdk": 21,
+      "publisher": "flyinghead",
+      "license": "GPL-2.0 (mã nguồn mở, được phép phân phối lại)",
+      "genres": ["Giả lập Dreamcast"],
+      "description": "Món thử của kho cửa hàng: tải APK từ trang phát hành chính thức của Flycast, kèm 1 file hướng dẫn nhỏ vào Download/RetroLauncher/shop/flycast-test/.",
+      "apk": {
+        "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-2.7.apk",
+        "sha256": "1ac54d77b8283f6d58d077396d0916ec12c15b7e4ada9d957836a64590756c00",
+        "size": 36280670
+      },
+      "files": [
+        {
+          "url": "test/huong-dan.zip",
+          "sha256": "eece293eba01092a1873048fe3201402cc9ea6a02d7b52952a348adb404a8506",
+          "size": 295,
+          "name": "huong-dan.zip",
+          "target": "download",
+          "extract": true
+        }
+      ]
+    }
+  ]
+}
