@@ -1,0 +1,75 @@
+{
+  "updated": "2026-11-28T10:08:23Z",
+  "releases": {
+    "retroarch": {
+      "tag": "1.22.2",
+      "url": "https://buildbot.libretro.com/stable/1.22.2/android/RetroArch_aarch64.apk",
+      "name": "RetroArch_aarch64.apk",
+      "size": 0,
+      "sha": ""
+    },
+    "ppsspp": {
+      "tag": "1_20_4",
+      "url": "https://www.ppsspp.org/files/1_20_4/ppsspp.apk",
+      "name": "ppsspp.apk",
+      "size": 0,
+      "sha": ""
+    },
+    "armsx2": {
+      "tag": "2.9.7",
+      "url": "https://github.com/ARMSX2/ARMSX2/releases/download/2.9.7/ARMSX2-2.9.7-a11-armv8.2-sdk30.apk",
+      "name": "ARMSX2-2.9.7-a11-armv8.2-sdk30.apk",
+      "size": 67922211,
+      "sha": "7bf6a24d7aec91e2c2466f78ebc8844804d0218b546bf5df5c63fb7d9c4d5601"
+    },
+    "azahar": {
+      "tag": "2127.0.1",
+      "url": "https://github.com/azahar-emu/azahar/releases/download/2127.0.1/azahar-android-vanilla-2127.0.1.apk",
+      "name": "azahar-android-vanilla-2127.0.1.apk",
+      "size": 51193451,
+      "sha": "54b22d5c6c25383944b99806b8722fd0f738e42eaccd8cea9fc11695081ef196"
+    },
+    "melonds": {
+      "tag": "2.0.1",
+      "url": "https://github.com/rafaelvcaetano/melonDS-android/releases/download/2.0.1/app-gitHub-prod-release.apk",
+      "name": "app-gitHub-prod-release.apk",
+      "size": 21061910,
+      "sha": "646eb4564c71b0817ace6474e92c169da16630d58826c43e0fe648896311ec94"
+    },
+    "flycast": {
+      "tag": "v2.7",
+      "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-2.7.apk",
+      "name": "flycast-2.7.apk",
+      "size": 36280670,
+      "sha": "1ac54d77b8283f6d58d077396d0916ec12c15b7e4ada9d957836a64590756c00"
+    },
+    "vita3k": {
+      "tag": "v12",
+      "url": "https://github.com/Vita3K/Vita3K-Android/releases/download/v12/vita3k-android-release-12.apk",
+      "name": "vita3k-android-release-12.apk",
+      "size": 14823479,
+      "sha": ""
+    },
+    "aps3e": {
+      "tag": "2.43",
+      "url": "https://github.com/aenu1/aps3e/releases/download/2.43/2.43.apk",
+      "name": "2.43.apk",
+      "size": 40122859,
+      "sha": "c5a58fb056ae333b8bd6ed69e6bfacdd1e5bf7e0ac2134456a0622bd94a3e466"
+    },
+    "winlator": {
+      "tag": "v11.2.0",
+      "url": "https://github.com/brunodev85/winlator/releases/download/v11.2.0/Winlator_11.2.apk",
+      "name": "Winlator_11.2.apk",
+      "size": 157549075,
+      "sha": "ea5c81bf0e5b90a6b9ccb8007121ab6738c8646a5a60b341ce0ac2b33f1d100a"
+    },
+    "mame4droid": {
+      "tag": "v1.41.2",
+      "url": "https://github.com/seleuco/MAME4droid-Current/releases/download/v1.41.2/MAME4droid.2026-1.41.2-release.apk",
+      "name": "MAME4droid.2026-1.41.2-release.apk",
+      "size": 169562047,
+      "sha": "b2e05497f4c7b8b0d5ac84a4755569050f60a4c9c69c7e219f6783bd9c5bb2ad"
+    }
+  }
+}
