@@ -1,127 +1,127 @@
 {
- "_ghi_chu": "Danh sách Kho giả lập. Chỉ nguồn CHÍNH THỨC của tác giả, không dùng Google Play (khách không cần tài khoản Google). esde = tên emulator trong esde.json (để tự biết hệ máy + package). repo = GitHub có file .apk trong Releases (tải & cài thẳng, tự biết bản mới). direct = trang tải chính thức có link .apk: index (trang để đọc), match (regex, nhóm 1 = phiên bản), url (mẫu link, {v} = phiên bản), pick = first (bản đầu tiên trên trang) | max (số lớn nhất). asset = regex lọc tên file .apk trong GitHub Releases. page = trang tải chính thức. labels = tên hệ máy hiện thêm khi không có trong esde.json.",
- "version": 2,
- "emulators": [
-  {
-   "id": "retroarch",
-   "name": "RetroArch",
-   "esde": "RETROARCH",
-   "direct": {
-    "index": "https://buildbot.libretro.com/stable/",
-    "match": "/stable/(\\d+\\.\\d+\\.\\d+)/",
-    "url": "https://buildbot.libretro.com/stable/{v}/android/RetroArch_aarch64.apk",
-    "pick": "max"
-   },
-   "page": "https://www.retroarch.com/?page=platforms",
-   "note": "Một app chạy hàng chục hệ máy (NES, SNES, GBA, PS1, N64, Mega Drive...) qua core libretro"
-  },
-  {
-   "id": "ppsspp",
-   "name": "PPSSPP",
-   "esde": "PPSSPP",
-   "direct": {
-    "index": "https://www.ppsspp.org/download/",
-    "match": "files/(\\d+(?:_\\d+)+)/ppsspp\\.apk",
-    "url": "https://www.ppsspp.org/files/{v}/ppsspp.apk",
-    "pick": "first"
-   },
-   "page": "https://www.ppsspp.org/download/",
-   "note": "Giả lập PSP, chạy hầu hết game"
-  },
-  {
-   "id": "armsx2",
-   "name": "ARMSX2",
-   "esde": "ARMSX2",
-   "repo": "ARMSX2/ARMSX2",
-   "page": "https://github.com/ARMSX2/ARMSX2",
-   "note": "Giả lập PS2 mã nguồn mở, dựa trên PCSX2"
-  },
-  {
-   "id": "dolphin",
-   "name": "Dolphin",
-   "esde": "DOLPHIN",
-   "direct": {
-    "index": "https://dolphin-emu.org/download/",
-    "match": "releases/(\\d{4}[a-z]?)/dolphin-\\d{4}[a-z]?\\.apk",
-    "url": "https://dl.dolphin-emu.org/releases/{v}/dolphin-{v}.apk",
-    "pick": "first"
-   },
-   "page": "https://dolphin-emu.org/download/",
-   "note": "Giả lập GameCube và Wii"
-  },
-  {
-   "id": "azahar",
-   "name": "Azahar",
-   "esde": "AZAHAR",
-   "repo": "azahar-emu/azahar",
-   "page": "https://azahar-emu.org/",
-   "note": "Giả lập 3DS (kế thừa Citra/Lime3DS)"
-  },
-  {
-   "id": "melonds",
-   "name": "melonDS",
-   "esde": "MELONDS",
-   "repo": "rafaelvcaetano/melonDS-android",
-   "page": "https://github.com/rafaelvcaetano/melonDS-android",
-   "note": "Giả lập NDS mã nguồn mở"
-  },
-  {
-   "id": "flycast",
-   "name": "Flycast",
-   "esde": "FLYCAST",
-   "repo": "flyinghead/flycast",
-   "page": "https://github.com/flyinghead/flycast/releases",
-   "note": "Dreamcast, Naomi, Atomiswave"
-  },
-  {
-   "id": "eden",
-   "name": "Eden",
-   "esde": "EDEN",
-   "repo": "eden-emulator/Releases",
-   "page": "https://eden-emu.dev/",
-   "packages": [
-    "dev.eden.eden_emulator"
-   ],
-   "note": "Giả lập Switch. Cần firmware và key từ máy Switch của bạn"
-  },
-  {
-   "id": "vita3k",
-   "name": "Vita3K",
-   "repo": "Vita3K/Vita3K-Android",
-   "page": "https://vita3k.org/",
-   "packages": [
-    "org.vita3k.emulator"
-   ],
-   "labels": [
-    "PS Vita"
-   ],
-   "note": "Giả lập PS Vita (thử nghiệm)"
-  },
-  {
-   "id": "aps3e",
-   "name": "aPS3e",
-   "esde": "APS3E",
-   "repo": "aenu1/aps3e",
-   "page": "https://github.com/aenu1/aps3e",
-   "note": "Giả lập PS3 (thử nghiệm, cần máy mạnh)"
-  },
-  {
-   "id": "winlator",
-   "name": "Winlator",
-   "esde": "WINLATOR-GLIBC",
-   "repo": "brunodev85/winlator",
-   "packages": [
-    "com.winlator"
-   ],
-   "note": "Chạy game Windows trên Android"
-  },
-  {
-   "id": "mame4droid",
-   "name": "MAME4droid",
-   "esde": "MAME4DROID-CURRENT",
-   "repo": "seleuco/MAME4droid-Current",
-   "page": "https://github.com/seleuco/MAME4droid-Current",
-   "note": "Máy arcade (MAME)"
-  }
- ]
+  "_ghi_chu": "Danh sách Kho giả lập. Chỉ nguồn CHÍNH THỨC của tác giả, không dùng Google Play (khách không cần tài khoản Google). esde = tên emulator trong esde.json (để tự biết hệ máy + package). repo = GitHub có file .apk trong Releases (tải & cài thẳng, tự biết bản mới). direct = trang tải chính thức có link .apk: index (trang để đọc), match (regex, nhóm 1 = phiên bản), url (mẫu link, {v} = phiên bản), pick = first (bản đầu tiên trên trang) | max (số lớn nhất). asset = regex lọc tên file .apk trong GitHub Releases. page = trang tải chính thức. labels = tên hệ máy hiện thêm khi không có trong esde.json.",
+  "version": 3,
+  "emulators": [
+    {
+      "id": "retroarch",
+      "name": "RetroArch",
+      "esde": "RETROARCH",
+      "direct": {
+        "index": "https://buildbot.libretro.com/stable/",
+        "match": "/stable/(\\d+\\.\\d+\\.\\d+)/",
+        "url": "https://buildbot.libretro.com/stable/{v}/android/RetroArch_aarch64.apk",
+        "pick": "max"
+      },
+      "page": "https://www.retroarch.com/?page=platforms",
+      "note": "Một app chạy hàng chục hệ máy (NES, SNES, GBA, PS1, N64, Mega Drive...) qua core libretro"
+    },
+    {
+      "id": "ppsspp",
+      "name": "PPSSPP",
+      "esde": "PPSSPP",
+      "direct": {
+        "index": "https://www.ppsspp.org/download/",
+        "match": "files/(\\d+(?:_\\d+)+)/ppsspp\\.apk",
+        "url": "https://www.ppsspp.org/files/{v}/ppsspp.apk",
+        "pick": "first"
+      },
+      "page": "https://www.ppsspp.org/download/",
+      "note": "Giả lập PSP, chạy hầu hết game"
+    },
+    {
+      "id": "armsx2",
+      "name": "ARMSX2",
+      "esde": "ARMSX2",
+      "repo": "ARMSX2/ARMSX2",
+      "page": "https://github.com/ARMSX2/ARMSX2",
+      "note": "Giả lập PS2 mã nguồn mở, dựa trên PCSX2"
+    },
+    {
+      "id": "dolphin",
+      "name": "Dolphin",
+      "esde": "DOLPHIN",
+      "direct": {
+        "index": "https://dolphin-emu.org/download/",
+        "match": "releases/(\\d{4}[a-z]?)/dolphin-\\d{4}[a-z]?\\.apk",
+        "url": "https://dl.dolphin-emu.org/releases/{v}/dolphin-{v}.apk",
+        "pick": "first"
+      },
+      "page": "https://dolphin-emu.org/download/",
+      "note": "Giả lập GameCube và Wii"
+    },
+    {
+      "id": "azahar",
+      "name": "Azahar",
+      "esde": "AZAHAR",
+      "repo": "azahar-emu/azahar",
+      "page": "https://azahar-emu.org/",
+      "note": "Giả lập 3DS (kế thừa Citra/Lime3DS)",
+      "asset": "vanilla"
+    },
+    {
+      "id": "melonds",
+      "name": "melonDS",
+      "esde": "MELONDS",
+      "repo": "rafaelvcaetano/melonDS-android",
+      "page": "https://github.com/rafaelvcaetano/melonDS-android",
+      "note": "Giả lập NDS mã nguồn mở"
+    },
+    {
+      "id": "flycast",
+      "name": "Flycast",
+      "esde": "FLYCAST",
+      "repo": "flyinghead/flycast",
+      "page": "https://github.com/flyinghead/flycast/releases",
+      "note": "Dreamcast, Naomi, Atomiswave"
+    },
+    {
+      "id": "eden",
+      "name": "Eden",
+      "esde": "EDEN",
+      "page": "https://eden-emu.dev/",
+      "packages": [
+        "dev.eden.eden_emulator"
+      ],
+      "note": "Giả lập Switch. GitHub của Eden bị chặn (2/2026): mở trang chính thức để tải. Cần firmware và key từ máy Switch của bạn"
+    },
+    {
+      "id": "vita3k",
+      "name": "Vita3K",
+      "repo": "Vita3K/Vita3K-Android",
+      "page": "https://vita3k.org/",
+      "packages": [
+        "org.vita3k.emulator"
+      ],
+      "labels": [
+        "PS Vita"
+      ],
+      "note": "Giả lập PS Vita (thử nghiệm)"
+    },
+    {
+      "id": "aps3e",
+      "name": "aPS3e",
+      "esde": "APS3E",
+      "repo": "aenu1/aps3e",
+      "page": "https://github.com/aenu1/aps3e",
+      "note": "Giả lập PS3 (thử nghiệm, cần máy mạnh)"
+    },
+    {
+      "id": "winlator",
+      "name": "Winlator",
+      "esde": "WINLATOR-GLIBC",
+      "repo": "brunodev85/winlator",
+      "packages": [
+        "com.winlator"
+      ],
+      "note": "Chạy game Windows trên Android"
+    },
+    {
+      "id": "mame4droid",
+      "name": "MAME4droid",
+      "esde": "MAME4DROID-CURRENT",
+      "repo": "seleuco/MAME4droid-Current",
+      "page": "https://github.com/seleuco/MAME4droid-Current",
+      "note": "Máy arcade (MAME)"
+    }
+  ]
 }
