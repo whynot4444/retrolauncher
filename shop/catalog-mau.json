@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "name": "Kho WEIRDSTORE",
+  "updated": "2026-11-28",
+  "notice": "Chào mừng tới kho game của WEIRDSTORE. Mọi game ở đây đều có giấy phép phát hành.",
+  "items": [
+    {
+      "id": "vi-du-game-android",
+      "type": "app",
+      "name": "Tên game Android (ví dụ)",
+      "version": "1.2.0",
+      "version_code": 120,
+      "package": "com.vidu.tengame",
+      "min_sdk": 29,
+      "publisher": "Studio Ví Dụ",
+      "license": "Giấy phép phân phối số WS-2026-001 (Studio Ví Dụ cấp cho WEIRDSTORE, ký 01/12/2026)",
+      "genres": ["Hành động", "Phiêu lưu"],
+      "cover": "covers/vi-du-game-android.jpg",
+      "description": "Mô tả ngắn hiện ở khung chi tiết.",
+      "apk": {
+        "url": "files/vi-du-game-android-1.2.0.apk",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "size": 123456789
+      },
+      "files": [
+        {
+          "url": "files/vi-du-game-android-data.zip",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "size": 987654321,
+          "name": "data.zip",
+          "target": "download",
+          "extract": true
+        }
+      ]
+    },
+    {
+      "id": "vi-du-game-snes",
+      "type": "rom",
+      "name": "Tên game SNES (ví dụ)",
+      "system": "snes",
+      "version": "1.0",
+      "version_code": 1,
+      "publisher": "Nhà phát hành Ví Dụ",
+      "license": "Giấy phép phân phối số WS-2026-002",
+      "cover": "covers/vi-du-game-snes.png",
+      "description": "Game tải thẳng vào thư mục ROM/snes, launcher tự quét lại.",
+      "files": [
+        {
+          "url": "files/vi-du-game-snes.zip",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "size": 1048576,
+          "name": "Vi Du Game.zip",
+          "target": "rom",
+          "extract": false
+        }
+      ]
+    }
+  ]
+}
