@@ -104,7 +104,7 @@ def main():
         req = p.get("requirements", {})
         art, media = p.get("art") or {}, p.get("media") or {}
         pname = plats.get(p.get("original_platform"), p.get("original_platform", ""))
-        if pname.lower() in ("other", "others"):
+        if pname.lower() in ("other", "others", "otra", "otro", "otros", "otras"):
             pname = "Khác"
         old = old_by_repo.get(f["repo"].lower()) or (old_by_pkg.get(f.get("package")) if f.get("package") else None)
         data_files = "|".join(
