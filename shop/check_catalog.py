@@ -52,7 +52,9 @@ def check_file(f, where, errs, root=None, fill=False):
                 errs.append(f"{where}: size {f['size']} khác file thật {size}")
     elif root and p:
         errs.append(f"{where}: không thấy file {p}")
-    if not SHA.match(str(f.get("sha256", "")).lower()):
+    if not f.get("sha256") and url.startswith("https://"):
+        print(f"  ({where}: sha256 trống — GitHub Actions sẽ tự điền)")
+    elif not SHA.match(str(f.get("sha256", "")).lower()):
         errs.append(f"{where}: thiếu hoặc sai sha256 (64 ký tự hex)")
     elif f.get("sha256") == "0" * 64:
         errs.append(f"{where}: sha256 còn là số 0 của file mẫu")
