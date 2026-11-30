@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T10:08:23Z",
+  "updated": "2026-11-30T08:21:18Z",
   "releases": {
     "retroarch": {
       "tag": "1.22.2",
@@ -23,11 +23,11 @@
       "sha": "7bf6a24d7aec91e2c2466f78ebc8844804d0218b546bf5df5c63fb7d9c4d5601"
     },
     "azahar": {
-      "tag": "2127.0.1",
-      "url": "https://github.com/azahar-emu/azahar/releases/download/2127.0.1/azahar-android-vanilla-2127.0.1.apk",
-      "name": "azahar-android-vanilla-2127.0.1.apk",
-      "size": 51193451,
-      "sha": "54b22d5c6c25383944b99806b8722fd0f738e42eaccd8cea9fc11695081ef196"
+      "tag": "2127.1",
+      "url": "https://github.com/azahar-emu/azahar/releases/download/2127.1/azahar-android-vanilla-2127.1.apk",
+      "name": "azahar-android-vanilla-2127.1.apk",
+      "size": 51235759,
+      "sha": "237e005c31f547b85d2483aa35ad63b789a222c0fc211ec8c93f2cb1c9eda600"
     },
     "melonds": {
       "tag": "2.0.1",
