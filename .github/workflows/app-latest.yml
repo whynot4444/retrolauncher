@@ -12,6 +12,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # sự kiện release chạy ở tag (không đẩy được) -> lấy nhánh main
       - run: python3 scripts/app_latest.py
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

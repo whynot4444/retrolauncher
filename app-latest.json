@@ -1,8 +1,8 @@
 {
-  "tag": "v0.5",
-  "notes": "## Retro Launcher 0.5\r\n\r\n### Kho game Retro\r\n- Giao diện mới với ảnh bìa, trang giới thiệu từng game\r\n- Tải nền, tạm dừng / tiếp tục, báo khi tải xong\r\n- Tự vào đúng thư mục game, chọn được thẻ nhớ\r\n- Đăng nhập bằng QR hoặc tài khoản, bàn phím cho tay cầm\r\n\r\n### Ứng dụng đã cài\r\n- Gỡ cài đặt / bỏ khỏi kệ ngay trên kệ\r\n\r\n### Khác\r\n- Cập nhật danh sách port mới nhất (gần 780 port)\r\n- Cài đặt gọn hơn: giả lập nằm trong Cài đặt\r\n",
-  "apk_url": "https://github.com/whynot4444/retrolauncher/releases/download/v0.5/RetroLauncher-v0.5.apk",
-  "apk_name": "RetroLauncher-v0.5.apk",
-  "size": 39882100,
-  "sha256": "201106b29efab3bbf0cc4955d6053b0c890f5b34fc9fdf047f56779027aaac82"
+  "tag": "v0.5.1",
+  "notes": "## Retro Launcher 0.5.1\r\n\r\n- Máy 2 màn: màn trên hiện game đang chọn trong Kho game Retro (ảnh bìa, trạng thái tải, giới thiệu)\r\n- Kiểm tra bản mới ổn định hơn, không còn báo \"GitHub tạm giới hạn lượt hỏi\"\r\n",
+  "apk_url": "https://github.com/whynot4444/retrolauncher/releases/download/v0.5.1/RetroLauncher-v0.5.1.apk",
+  "apk_name": "RetroLauncher-v0.5.1.apk",
+  "size": 39207896,
+  "sha256": "489f81e19a8b6440a5408e3960c398b9aef10b3c66b9735b999ead013ec6d427"
 }
