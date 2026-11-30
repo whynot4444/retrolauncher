@@ -1,0 +1,21 @@
+name: Bản app mới nhất (app-latest.json)
+on:
+  release:
+    types: [published, edited]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  latest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/app_latest.py
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Lưu nếu có thay đổi
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898729+github-actions[bot]@users.noreply.github.com"
+          git add app-latest.json
+          git diff --cached --quiet || (git commit -m "Cập nhật app-latest.json" && (git push || (git pull --rebase && git push) || (sleep 15 && git pull --rebase && git push)))
