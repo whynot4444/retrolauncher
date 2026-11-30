@@ -1,8 +1,8 @@
 {
   "format": 1,
-  "name": "Kho Game Weirdstore",
+  "name": "Kho game Retro",
   "updated": "2026-11-30",
-  "notice": "Kho Game Weirdstore đang chạy thử: món bên dưới để thử tải, tạm dừng/tiếp tục và cài đặt. Game sẽ được bổ sung khi máy chủ của shop hoạt động.",
+  "notice": "Kho game Retro đang chạy thử: món bên dưới để thử tải, tạm dừng/tiếp tục và cài đặt. Game sẽ được bổ sung khi máy chủ của shop hoạt động.",
   "items": [
     {
       "id": "flycast-test",
