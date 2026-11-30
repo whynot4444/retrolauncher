@@ -1,8 +1,8 @@
 {
-  "tag": "v0.5.2",
-  "notes": "## Retro Launcher 0.5.2\r\n\r\n- Sửa lỗi bấm Start (Menu), Cài đặt, Kho game bị đứng, không chọn được\r\n- Sửa lỗi vào Kho game bằng nút Y rồi bấm B không thoát được\r\n- Kho port: sửa lỗi không nhận phím (máy 2 màn)\r\n- Tìm kiếm (Kho port, Tìm game) dùng bàn phím tay cầm, không còn bàn phím che kín màn hình\r\n",
-  "apk_url": "https://github.com/whynot4444/retrolauncher/releases/download/v0.5.2/RetroLauncher-v0.5.2.apk",
-  "apk_name": "RetroLauncher-v0.5.2.apk",
-  "size": 39926244,
-  "sha256": "f4ed601f224ee253d584f399c9b59ce9ce8a19a79a3f595184fdb07c78741b75"
+  "tag": "v0.5.3",
+  "notes": "## Retro Launcher 0.5.3\r\n\r\n- Máy 2 màn: sửa lỗi đổi kệ sang màn kia rồi bấm Start thì menu không di chuyển được\r\n- Kho port hiện thông tin port đang chọn ở màn thứ 2\r\n",
+  "apk_url": "https://github.com/whynot4444/retrolauncher/releases/download/v0.5.3/RetroLauncher-v0.5.3.apk",
+  "apk_name": "RetroLauncher-v0.5.3.apk",
+  "size": 39257052,
+  "sha256": "c4a08cfe5fbd1a4148c285d1e452200480621a80001eadcae262f7bd109b7df9"
 }
