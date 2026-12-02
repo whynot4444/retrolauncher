@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T08:21:18Z",
+  "updated": "2026-12-02T02:28:31Z",
   "releases": {
     "retroarch": {
       "tag": "1.22.2",
@@ -16,11 +16,11 @@
       "sha": ""
     },
     "armsx2": {
-      "tag": "2.9.7",
-      "url": "https://github.com/ARMSX2/ARMSX2/releases/download/2.9.7/ARMSX2-2.9.7-a11-armv8.2-sdk30.apk",
-      "name": "ARMSX2-2.9.7-a11-armv8.2-sdk30.apk",
-      "size": 67922211,
-      "sha": "7bf6a24d7aec91e2c2466f78ebc8844804d0218b546bf5df5c63fb7d9c4d5601"
+      "tag": "3.0",
+      "url": "https://github.com/ARMSX2/ARMSX2/releases/download/3.0/ARMSX2-3.0-a11-armv8.2-sdk30.apk",
+      "name": "ARMSX2-3.0-a11-armv8.2-sdk30.apk",
+      "size": 71453168,
+      "sha": "c3b3fbaaf790dc276124e7432d823ecbfaa0ea0f7c7a855e31e07f3c4154ebf8"
     },
     "azahar": {
       "tag": "2127.1",
