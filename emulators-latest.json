@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T07:45:45Z",
+  "updated": "2026-12-09T11:20:56Z",
   "releases": {
     "retroarch": {
       "tag": "1.22.2",
@@ -51,11 +51,11 @@
       "sha": ""
     },
     "aps3e": {
-      "tag": "2.43",
-      "url": "https://github.com/aenu1/aps3e/releases/download/2.43/2.43.apk",
-      "name": "2.43.apk",
-      "size": 40122859,
-      "sha": "c5a58fb056ae333b8bd6ed69e6bfacdd1e5bf7e0ac2134456a0622bd94a3e466"
+      "tag": "2.44",
+      "url": "https://github.com/aenu1/aps3e/releases/download/2.44/2.44.apk",
+      "name": "2.44.apk",
+      "size": 40093128,
+      "sha": "316f1cdabbda24b3e809a44476548522816a6c50ac1c5f5d4322c27728dfc549"
     },
     "winlator": {
       "tag": "v11.2.0",
