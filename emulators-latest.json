@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T11:20:56Z",
+  "updated": "2026-12-10T03:00:13Z",
   "releases": {
     "retroarch": {
       "tag": "1.22.2",
@@ -9,8 +9,8 @@
       "sha": ""
     },
     "ppsspp": {
-      "tag": "1_20_4",
-      "url": "https://www.ppsspp.org/files/1_20_4/ppsspp.apk",
+      "tag": "2_0",
+      "url": "https://www.ppsspp.org/files/2_0/ppsspp.apk",
       "name": "ppsspp.apk",
       "size": 0,
       "sha": ""
