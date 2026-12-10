@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T03:00:13Z",
+  "updated": "2026-12-10T22:42:12Z",
   "releases": {
     "retroarch": {
       "tag": "1.22.2",
@@ -16,11 +16,11 @@
       "sha": ""
     },
     "armsx2": {
-      "tag": "3.0.2",
-      "url": "https://github.com/ARMSX2/ARMSX2/releases/download/3.0.2/ARMSX2-3.0.2-a11-armv8.2-sdk30.apk",
-      "name": "ARMSX2-3.0.2-a11-armv8.2-sdk30.apk",
-      "size": 71453168,
-      "sha": "1645d3722f43ecdf9e8dbfd60c3ea740c65a18c19e1b19f6443c3d068d9d03f8"
+      "tag": "3.0.3",
+      "url": "https://github.com/ARMSX2/ARMSX2/releases/download/3.0.3/ARMSX2-3.0.3-a11-armv8.2-sdk30.apk",
+      "name": "ARMSX2-3.0.3-a11-armv8.2-sdk30.apk",
+      "size": 72116796,
+      "sha": "99e2d033a63056b72c6c89c6dbab2dcc6427afce56260e4af203ca030db45651"
     },
     "azahar": {
       "tag": "2127.1",
@@ -58,11 +58,11 @@
       "sha": "316f1cdabbda24b3e809a44476548522816a6c50ac1c5f5d4322c27728dfc549"
     },
     "winlator": {
-      "tag": "v11.2.0",
-      "url": "https://github.com/brunodev85/winlator/releases/download/v11.2.0/Winlator_11.2.apk",
-      "name": "Winlator_11.2.apk",
-      "size": 157549075,
-      "sha": "ea5c81bf0e5b90a6b9ccb8007121ab6738c8646a5a60b341ce0ac2b33f1d100a"
+      "tag": "v11.3.0",
+      "url": "https://github.com/brunodev85/winlator/releases/download/v11.3.0/Winlator_11.3.apk",
+      "name": "Winlator_11.3.apk",
+      "size": 157728899,
+      "sha": "5593adf02d807874fed7a734bdc90b9bbbdd85aae1f4403c38369f17799630dc"
     },
     "mame4droid": {
       "tag": "v1.41.2",
