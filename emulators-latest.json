@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T22:54:00Z",
+  "updated": "2026-12-26T05:52:26Z",
   "releases": {
     "retroarch": {
       "tag": "1.22.2",
@@ -21,6 +21,13 @@
       "name": "ARMSX2-3.0.6-a11-armv8.2-sdk30.apk",
       "size": 73173490,
       "sha": "4d57917a3809b51001399e9087549cc061b6f5f490b3fdc97b951678a1d1145a"
+    },
+    "dolphin": {
+      "tag": "2612",
+      "url": "https://dl.dolphin-emu.org/releases/2612/dolphin-2612.apk",
+      "name": "dolphin-2612.apk",
+      "size": 0,
+      "sha": ""
     },
     "azahar": {
       "tag": "2127.1.1",
