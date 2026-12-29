@@ -1,6 +1,6 @@
 {
-  "_ghi_chu": "Danh sách Kho giả lập. Chỉ nguồn CHÍNH THỨC của tác giả, không dùng Google Play (khách không cần tài khoản Google). esde = tên emulator trong esde.json (để tự biết hệ máy + package). repo = GitHub có file .apk trong Releases (tải & cài thẳng, tự biết bản mới). direct = trang tải chính thức có link .apk: index (trang để đọc), match (regex, nhóm 1 = phiên bản), url (mẫu link, {v} = phiên bản), pick = first (bản đầu tiên trên trang) | max (số lớn nhất). asset = regex lọc tên file .apk trong GitHub Releases. page = trang tải chính thức. labels = tên hệ máy hiện thêm khi không có trong esde.json.",
-  "version": 3,
+  "_ghi_chu": "Danh sách Kho giả lập. Chỉ nguồn CHÍNH THỨC của tác giả, không dùng Google Play (khách không cần tài khoản Google). esde = tên emulator trong esde.json (để tự biết hệ máy + package). repo = GitHub có file .apk trong Releases (tải & cài thẳng, tự biết bản mới). direct = trang tải chính thức có link .apk: index (trang để đọc), match (regex, nhóm 1 = phiên bản), url (mẫu link, {v} = phiên bản), pick = first (bản đầu tiên trên trang) | max (số lớn nhất). asset = regex lọc tên file .apk trong GitHub Releases. page = trang tải chính thức. labels = tên hệ máy hiện thêm khi không có trong esde.json. tag = date (lấy ngày phát hành làm phiên bản) | name (lấy số phiên bản trong tên bản phát hành), dùng khi tag GitHub không phải số phiên bản.",
+  "version": 4,
   "emulators": [
     {
       "id": "retroarch",
@@ -59,6 +59,22 @@
       "asset": "vanilla"
     },
     {
+      "id": "azahar-rf",
+      "name": "Azahar RF",
+      "esde": "AZAHAR-RF",
+      "repo": "rfandango/azahar-rf",
+      "page": "https://github.com/rfandango/azahar-rf/releases",
+      "asset": "^azahar-rf-[0-9a-f]+\\.apk$",
+      "tag": "date",
+      "packages": [
+        "io.github.rfandango.azahar"
+      ],
+      "labels": [
+        "3DS"
+      ],
+      "note": "Bản 3DS thử nghiệm: nhẹ hơn, có mod 60/120 FPS. Chỉ dành cho máy chip Snapdragon. Cài song song với Azahar được"
+    },
+    {
       "id": "melonds",
       "name": "melonDS",
       "esde": "MELONDS",
@@ -98,12 +114,71 @@
       "note": "Giả lập PS Vita (thử nghiệm)"
     },
     {
+      "id": "armsx3",
+      "name": "ARMSX3",
+      "esde": "ARMSX3",
+      "repo": "ARMSX2/ARMSX3",
+      "page": "https://github.com/ARMSX2/ARMSX3/releases",
+      "asset": "^ARMSX3-.*-a11-.*\\.apk$",
+      "packages": [
+        "com.armsx3",
+        "com.armsx3.play"
+      ],
+      "note": "Giả lập PS3 mới (thử nghiệm). Cần máy mạnh, RAM 8 GB trở lên và firmware từ máy PS3 của bạn"
+    },
+    {
       "id": "aps3e",
       "name": "aPS3e",
       "esde": "APS3E",
       "repo": "aenu1/aps3e",
       "page": "https://github.com/aenu1/aps3e",
       "note": "Giả lập PS3 (thử nghiệm, cần máy mạnh)"
+    },
+    {
+      "id": "cemu",
+      "name": "Cemu (WatermelonU)",
+      "esde": "CEMU",
+      "repo": "SapphireRhodonite/Cemu",
+      "page": "https://github.com/SapphireRhodonite/Cemu/releases",
+      "packages": [
+        "info.cemu.cemu.watermelonu",
+        "info.cemu.cemu"
+      ],
+      "note": "Giả lập Wii U (thử nghiệm), hỗ trợ máy 2 màn hình"
+    },
+    {
+      "id": "hakux",
+      "name": "hakuX",
+      "esde": "HAKUX",
+      "repo": "rfandango/hakuX",
+      "page": "https://github.com/rfandango/hakuX/releases",
+      "note": "Giả lập Xbox đời đầu (thử nghiệm), không cần file BIOS"
+    },
+    {
+      "id": "xendroid",
+      "name": "Xendroid+",
+      "esde": "XENDROID",
+      "repo": "phforner0/Xendroid-Plus",
+      "page": "https://github.com/phforner0/Xendroid-Plus/releases",
+      "tag": "name",
+      "packages": [
+        "xendroid.compose.fork"
+      ],
+      "note": "Giả lập Xbox 360 (thử nghiệm). Cần máy mạnh, hợp nhất chip Snapdragon"
+    },
+    {
+      "id": "gamenative",
+      "name": "GameNative",
+      "repo": "utkarshdalal/GameNative",
+      "page": "https://github.com/utkarshdalal/GameNative/releases",
+      "asset": "^gamenative-v[\\d.]+\\.apk$",
+      "packages": [
+        "app.gamenative"
+      ],
+      "labels": [
+        "PC"
+      ],
+      "note": "Chơi game PC đã mua trên Steam, Epic, GOG. Đăng nhập và chọn game ngay trong app"
     },
     {
       "id": "winlator",
