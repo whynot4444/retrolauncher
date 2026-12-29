@@ -29,17 +29,36 @@ def score(name):
     if "legacy" in s or "chromeos" in s: v -= 3
     return v
 
-def from_github(repo, asset):
-    o = json.loads(get(f"https://api.github.com/repos/{repo}/releases/latest", api=True))
+def find_apks(o, asset):
     apks = [a for a in o.get("assets", []) if a["name"].lower().endswith(".apk")]
     if asset:
         rx = re.compile(asset, re.I)
         apks = [a for a in apks if rx.search(a["name"])]
+    return apks
+
+def from_github(repo, asset, tag_from=None):
+    o = json.loads(get(f"https://api.github.com/repos/{repo}/releases/latest", api=True))
+    apks = find_apks(o, asset)
+    if not apks:
+        # Bản "Latest" không phải app Android (vd. bản iOS, driver Turnip): lấy bản chính thức gần nhất có .apk đúng
+        for r in json.loads(get(f"https://api.github.com/repos/{repo}/releases?per_page=40", api=True)):
+            if r.get("draft") or r.get("prerelease"):
+                continue
+            apks = find_apks(r, asset)
+            if apks:
+                o = r
+                break
     if not apks:
         return None
     a = max(apks, key=lambda a: score(a["name"]))  # max giữ phần tử đầu khi bằng điểm, giống Kotlin maxByOrNull
     d = a.get("digest") or ""
-    return {"tag": o.get("tag_name", ""), "url": a["browser_download_url"], "name": a["name"],
+    tag = o.get("tag_name", "")
+    if tag_from == "date":            # tag là mã commit, không so sánh được: dùng ngày phát hành
+        tag = (o.get("published_at") or "")[:10] or tag
+    elif tag_from == "name":          # số phiên bản nằm trong tên bản phát hành
+        m = re.search(r"\d+(?:\.\d+)+", o.get("name") or "")
+        tag = m.group(0) if m else tag
+    return {"tag": tag, "url": a["browser_download_url"], "name": a["name"],
             "size": a.get("size", 0), "sha": d[7:].lower() if d.startswith("sha256:") else ""}
 
 def ver_key(v):
@@ -69,7 +88,7 @@ def main():
             if e.get("direct"):
                 r = from_direct(e["direct"])
             elif e.get("repo"):
-                r = from_github(e["repo"], e.get("asset"))
+                r = from_github(e["repo"], e.get("asset"), e.get("tag"))
             else:
                 continue
             if r:
